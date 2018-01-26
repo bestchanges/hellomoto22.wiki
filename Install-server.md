@@ -1,9 +1,10 @@
 Prepare environment
 
+    sudo apt-get install mongodb
     sudo apt-get install python3-pip
     sudo pip3 install virtualenv
     sudo pip3 install virtualenvwrapper
-    virtualenv -p /usr/bin/python3.5 bestminer
+    mkvirtualenv -p /usr/bin/python3.5 bestminer
 
 Clone from GIT with your userkey
 
