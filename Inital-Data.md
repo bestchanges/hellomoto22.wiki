@@ -16,8 +16,7 @@ Will be dereferenced used mongo query for referece object:
 currency: {'name': 'BTC'}
 ```
 
-
-= Objects
+# Objects
 * exchange
 * pool
 * exchange_account
@@ -27,9 +26,11 @@ currency: {'name': 'BTC'}
 
 # Where
 data files contains in 'data' directory of the server.
-1. Load <object>_common.yaml (if exists)
-2. Load platform specific Shall be either '<object>_test.yaml', '<object>_development.yaml', '<object>_production.yaml'
-3. Load installation specific <object>.yaml (is exists).
+Each object is one of 
+
+1. Load object_common.yaml (if exists)
+2. Load platform specific Shall be either 'object_test.yaml', 'object_development.yaml', 'object_production.yaml'
+3. Load installation specific object.yaml (is exists).
 
 # Import
 1. Lookup existing by primary key. 
