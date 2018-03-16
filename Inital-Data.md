@@ -19,6 +19,7 @@ currency: {'name': 'BTC'}
 # Objects
 * exchange
 * pool
+* miner_program
 * exchange_account
 * pool_account
 * currency
