@@ -17,7 +17,7 @@ or
 # Configure
 
 make server/settings.py
-'''
+```python
 MAIL_SERVER = 'smtp.gmail.com'
 MAIL_PORT = 465
 MAIL_USE_SSL = True
@@ -25,4 +25,4 @@ MAIL_USERNAME = 'bestminer@bestminer.io'
 MAIL_PASSWORD = 'pass'
 MAIL_DEBUG = False
 MAIL_DEFAULT_SENDER = 'bestminer@bestminer.io'
-'''
+```
