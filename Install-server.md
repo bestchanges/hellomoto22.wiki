@@ -1,13 +1,10 @@
-
-
-Prepare environment
+# Prepare environment
 
     sudo apt-get install -y python3-pip
     sudo pip3 install virtualenv
-    # sudo pip3 install virtualenvwrapper
-    # do not do it globally mkvirtualenv -p /usr/bin/python3.5 bestminer
+    virtualenv .python
 
-Mongo
+# Mongo
 
     sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 2930ADAE8CAF5059EE73BB4B58712A2291FA4AD5
     echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/3.6 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.6.list
@@ -16,13 +13,18 @@ Mongo
     sudo apt-get install -y mongodb-org
     sudo service mongod start
 
-Clone from GIT with your userkey
+# Clone from GIT with your userkey
 
     git clone git@github.com:egorfedorov29/hellomoto22.git
 
 or
 
     git clone https://github.com/egorfedorov29/hellomoto22
+
+```
+vi .basrc # add . ./.python/bin/activate
+./update.sh
+```
 
 # Configure
 
