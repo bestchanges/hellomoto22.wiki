@@ -10,6 +10,8 @@ cat > .ssh/authorized_keys
 
 ## Swap
 
+Some VPS disable adding swap... Ugh..
+
 follow: https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
 
 To create 1Gb swap:
