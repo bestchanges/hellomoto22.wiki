@@ -1,14 +1,14 @@
 # Prepare environment
 
     sudo apt-get install -y python3-pip
-    sudo apt-get install -y nginx
     sudo pip3 install virtualenv
     virtualenv .python
 
 # NGINX
 
 ```
-cat > /etc/nginx/sites-available/bestminer
+sudo apt-get install -y nginx
+sudo vi /etc/nginx/sites-available/bestminer
 ```
 ```
 server {
