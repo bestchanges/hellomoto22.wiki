@@ -2,7 +2,7 @@
 
 Prepare environment
 
-    sudo apt-get install python3-pip
+    sudo apt-get install -y python3-pip
     sudo pip3 install virtualenv
     # sudo pip3 install virtualenvwrapper
     # do not do it globally mkvirtualenv -p /usr/bin/python3.5 bestminer
