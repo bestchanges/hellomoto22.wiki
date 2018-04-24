@@ -1,8 +1,32 @@
 # Prepare environment
 
     sudo apt-get install -y python3-pip
+    sudo apt-get install -y nginx
     sudo pip3 install virtualenv
     virtualenv .python
+
+# NGINX
+
+```
+cat > /etc/nginx/sites-available/bestminer
+```
+```
+server {
+    listen 80;
+    server_name bestminer.io;
+
+    location = /favicon.ico { access_log off; log_not_found off; }
+    location /static/ {
+        root /home/bestminer/hellomoto22/server/bestminer;
+    }
+
+    location / {
+        include proxy_params;
+        proxy_pass http://localhost:5000;
+    }
+}
+
+```
 
 # Mongo
 
