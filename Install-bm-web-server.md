@@ -41,6 +41,7 @@ sudo service nginx start
     sudo apt-get install -y apt-transport-https
     sudo apt-get update
     sudo apt-get install -y mongodb-org
+    sudo systemctl enable mongod.service
     sudo service mongod start
 
 # Clone from GIT with your userkey
