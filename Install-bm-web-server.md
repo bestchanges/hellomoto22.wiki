@@ -10,6 +10,7 @@
 sudo apt-get install -y nginx
 sudo vi /etc/nginx/sites-available/bestminer
 ```
+Content:
 ```
 server {
     listen 80;
@@ -26,6 +27,12 @@ server {
     }
 }
 
+```
+
+Commands:
+```
+sudo ln -s /etc/nginx/sites-available/bestminer /etc/nginx/sites-enabled/
+sudo service nginx start
 ```
 
 # Mongo
