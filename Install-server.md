@@ -14,6 +14,7 @@ Mongo
     sudo apt-get install -y apt-transport-https
     sudo apt-get update
     sudo apt-get install -y mongodb-org
+    sudo service mongod start
 
 Clone from GIT with your userkey
 
