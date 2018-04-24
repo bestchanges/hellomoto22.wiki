@@ -82,3 +82,15 @@ root      hard    nofile      500000
 root      soft    nofile      500000
 ```
 
+# Performance
+
+
+from: https://www.thomas-krenn.com/en/wiki/Linux_I/O_Performance_Tests_using_dd
+```
+
+```
+
+# Store information
+
+here: 
+
