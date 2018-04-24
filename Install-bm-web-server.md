@@ -2,7 +2,6 @@
 
     sudo apt-get install -y python3-pip
     sudo pip3 install virtualenv
-    virtualenv .python
 
 # NGINX
 
@@ -53,6 +52,8 @@ or
     git clone https://github.com/egorfedorov29/hellomoto22
 
 ```
+virtualenv .python
+. ./.python/bin/activate
 vi .basrc # add . ./.python/bin/activate
 ./update.sh
 ```
