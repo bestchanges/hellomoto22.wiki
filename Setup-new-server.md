@@ -86,6 +86,13 @@ root      hard    nofile      500000
 root      soft    nofile      500000
 ```
 
+# Monitoring
+
+```
+sudo apt-get install python-pip python-psutil 
+sudo pip install glances
+```
+
 # Performance
 
 
