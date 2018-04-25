@@ -71,3 +71,10 @@ MAIL_PASSWORD = 'pass'
 MAIL_DEBUG = False
 MAIL_DEFAULT_SENDER = 'bestminer@bestminer.io'
 ```
+
+# Autorun
+vi /etc/rc.local
+```
+hostname <NAME>.bestminer.io
+su - user -c './all.sh start'
+```
