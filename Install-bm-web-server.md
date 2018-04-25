@@ -9,15 +9,14 @@
 sudo apt-get install -y nginx
 sudo vi /etc/nginx/sites-available/bestminer
 ```
-Content:
+Content (mind about static location, and proxy_pass port number)
 ```
 server {
-    listen 80;
-    server_name bestminer.io;
+    listen 80 default_server;
 
     location = /favicon.ico { access_log off; log_not_found off; }
     location /static/ {
-        root /home/bestminer/hellomoto22/server/bestminer;
+        root /home/user/hellomoto22/server/bestminer;
     }
 
     location / {
