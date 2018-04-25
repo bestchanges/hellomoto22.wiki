@@ -26,6 +26,11 @@ server {
 }
 
 ```
+If you have apache2 installed, remove it:
+```
+sudo apt-get --purge remove apache2
+sudo apt-get remove apache2-common
+```
 
 Commands:
 ```
