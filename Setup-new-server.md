@@ -53,8 +53,9 @@ sudo service hostname start
 ```
 # Secure 
 ```
-    sudo service denyhosts restart
-    sudo service fail2ban restart
+sudo apt-get install denyhosts fail2ban 
+sudo service denyhosts restart
+sudo service fail2ban restart
 ```
 ```
 vi  /etc/ssh/sshd_config
