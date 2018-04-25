@@ -30,6 +30,7 @@ server {
 Commands:
 ```
 sudo ln -s /etc/nginx/sites-available/bestminer /etc/nginx/sites-enabled/
+sudo rm /etc/nginx/sites-enabled/default
 sudo service nginx start
 ```
 
