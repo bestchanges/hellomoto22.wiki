@@ -58,7 +58,7 @@ or
     git clone https://github.com/egorfedorov29/hellomoto22
 
 ```
-virtualenv .python
+virtualenv -p python3.5 .python
 . ./.python/bin/activate
 vi .basrc # add . ./.python/bin/activate
 ./update.sh
