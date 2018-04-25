@@ -1,6 +1,9 @@
 # Install
 ssh as root:
 ```
+apt-get update
+apt-get upgrade
+
 useradd user
 su - user
 mkdir .ssh
