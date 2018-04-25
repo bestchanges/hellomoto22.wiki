@@ -91,7 +91,5 @@ from: https://www.thomas-krenn.com/en/wiki/Linux_I/O_Performance_Tests_using_dd
 
 ```
 
-# Store information
-
-here: 
+Store stat and config: https://docs.google.com/spreadsheets/d/1IIo3srX3ZzqnDVG_WvE7zugzOo5qTdxLmfRvRkn8lvg/edit#gid=0
 
