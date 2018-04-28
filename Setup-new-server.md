@@ -88,10 +88,7 @@ root      soft    nofile      500000
 
 # Monitoring
 
-```
-sudo pip install glances[action,browser,cloud,cpuinfo,folders,ip,raid,web]
-```
-TODO: make component bm-glances
+use component https://github.com/bestminer12/bm-glances
 
 # Performance
 
